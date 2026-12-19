@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="IO Guden: Software Engineer, Technology Founder and Systems Architect" width="100%">
+  <img src="https://raw.githubusercontent.com/guden/.github/main/profile/banner.svg" alt="IO Guden: Software Engineer, Technology Founder and Systems Architect" width="100%">
 </p>
 
 <p align="center">
